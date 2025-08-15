@@ -1,0 +1,15 @@
+# Core
+pandas
+numpy
+scikit-learn
+matplotlib
+wordcloud
+jupyter
+
+# Data loading
+datasets>=2.18.0
+
+# Optional advanced model (later steps)
+transformers>=4.40.0
+torch # if you're using a GPU/CPU install, adjust to your platform
+joblib
